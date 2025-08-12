@@ -1,0 +1,26 @@
+.container{
+  width: 600px;
+  height: 800px;
+  border-style: groove;
+  border-color: black;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 10px 20px;
+  background-image: url(https://t3.ftcdn.net/jpg/05/28/84/02/360_F_528840255_aAZcVUvMlVuajglgBonbNzlxBORqo68K.jpg);
+} 
+.img{
+  text-align: center;
+  padding-top: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}  
+.content {
+  text-align: center;
+  font-family: sans-serif;
+}
+.button{
+  color: white;
+  background-color: black;
+  font-size: large;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  letter-spacing: 3px;
+}
